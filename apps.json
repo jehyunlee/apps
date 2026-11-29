@@ -146,9 +146,9 @@
   },
   "sakuranbo-yena": {
     "repository": "jehyunlee/app_sakuranbo_yena",
-    "ref": "aed2109ab94c03a56a892a2ae39685d1ed344b12",
+    "ref": "56e21dc72b42efe2a6776a9e1e25f1a2c93c634f",
     "path": "sakuranbo_yena",
     "title": "사쿠란보 청음실",
-    "description": "오오츠카 아이 원곡과 최예나·리례·왕보라의 가사와 음향을 원곡 시간축에서 비교하는 YouTube 전용 청음실."
+    "description": "일본어 원곡과 한국어 번안 세 종의 가사 IPA와 녹음 시차를 구분해 듣는 YouTube 청음실. 개정 논문과 36구절 자료를 제공합니다."
   }
 }
