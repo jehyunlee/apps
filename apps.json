@@ -143,5 +143,12 @@
     "ref": "7b31107bf066ce8996289df4af473a7680f58077",
     "title": "Data Artifact Atlas",
     "description": "Map 78 data artifacts across seven stages, from metric design to feedback gaming, and check which ones a text discusses or risks."
+  },
+  "sakuranbo-yena": {
+    "repository": "jehyunlee/app_sakuranbo_yena",
+    "ref": "d4bb0d89c73ac4a6eb2a598436f73dda7a3ea8ed",
+    "path": "sakuranbo_yena",
+    "title": "사쿠란보 청음실",
+    "description": "오오츠카 아이 원곡과 최예나·리례·왕보라의 가사와 음향을 원곡 시간축에서 비교하는 YouTube 전용 청음실."
   }
 }
