@@ -146,7 +146,7 @@
   },
   "sakuranbo-yena": {
     "repository": "jehyunlee/app_sakuranbo_yena",
-    "ref": "56e21dc72b42efe2a6776a9e1e25f1a2c93c634f",
+    "ref": "1756c2b47edfabb5aad9356da0372d5e3f264419",
     "path": "sakuranbo_yena",
     "title": "사쿠란보 청음실",
     "description": "일본어 원곡과 한국어 번안 세 종의 가사 IPA와 녹음 시차를 구분해 듣는 YouTube 청음실. 개정 논문과 36구절 자료를 제공합니다."
